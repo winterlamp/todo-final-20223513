@@ -1,5 +1,16 @@
+.git
+.gitignore
+.env
+.env.*
 node_modules
+**/node_modules
 **/__pycache__
 **/.pytest_cache
 backend/.venv
 backend/src/static
+backend/spec
+backend/pytest.ini
+**/*.md
+**/*.pdf
+*.exe
+scripts
